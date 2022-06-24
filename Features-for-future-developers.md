@@ -3,9 +3,9 @@
 
 ## New Experiment Tab
 
-Improve layout
-Make process more intuitive, users should be able to use it without training
-Provide insight on dataset contents
+* Improve layout
+* Make process more intuitive, users should be able to use it without training
+* Provide insight on dataset contents
 
 ## Active Experiments Tab
 
@@ -20,8 +20,8 @@ Improve progress bar to estimate time remaining
 
 ## Previous Results Tab
 
-Show more useful information on the used parameters
+* Show more useful information on the used parameters
 
-Documentation
+## Documentation
 
-Include more illustrations and graphs
+* Include more illustrations and graphs
