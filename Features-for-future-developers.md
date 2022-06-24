@@ -1,5 +1,5 @@
 # Future development of the FairRecKit-App
-# In this document tasks are documented that may still be implemented in the App part of the FairRecKit project.
+### In this document tasks are documented that may still be implemented in the App part of the FairRecKit project.
 
 ## New Experiment Tab
 
